@@ -85,7 +85,7 @@ on boot
     chmod 0664 /sys/class/touch/tp_dev/fod_status
 
     # Load Touch modules via isolated service after core modules are stable
-    start load-touch-modules
+    # start load-touch-modules
     start health-hal-2-1
     start vendor.vibrator-default
     setprop sys.usb.config adb
@@ -99,12 +99,12 @@ service touchfeature-hal-1-0 /vendor/bin/hw/vendor.xiaomi.hardware.touchfeature@
     onrestart restart touchfeature-hal-1-0
     seclabel u:r:recovery:s0
 
-service load-touch-modules /system/bin/modprobe --all=/lib/modules/modules.load.touch --dirname=/lib/modules
-    class core
-    user root
-    group root
-    oneshot
-    seclabel u:r:recovery:s0
+# service load-touch-modules /system/bin/modprobe --all=/lib/modules/modules.load.touch --dirname=/lib/modules
+#   class core
+#   user root
+#   group root
+#   oneshot
+#   seclabel u:r:recovery:s0
     
     
 service mtk.plpath.utils.link /system/bin/mtk_plpath_utils
