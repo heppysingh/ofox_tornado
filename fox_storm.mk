@@ -17,14 +17,14 @@ $(call inherit-product-if-exists, vendor/orangefox/config/common.mk)
 
 # Device identifier
 BOARD_VENDOR := xiaomi
-PRODUCT_DEVICE := tornado
-PRODUCT_NAME := fox_tornado
+PRODUCT_DEVICE := storm
+PRODUCT_NAME := fox_storm
 PRODUCT_BRAND := Redmi
 PRODUCT_MODEL := Redmi 15C 5G
 PRODUCT_MANUFACTURER := Xiaomi
 
 # Device path for OEM device tree
-DEVICE_PATH := device/xiaomi/tornado
+DEVICE_PATH := device/xiaomi/storm
 
 # Inherit from hardware-specific part of the product configuration
 $(call inherit-product, $(DEVICE_PATH)/device.mk)

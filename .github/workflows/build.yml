@@ -15,13 +15,13 @@ on:
       BUILD_TARGET:
         description: 'Build Target'
         required: true
-        default: 'fox_tornado-eng'
+        default: 'fox_storm-eng'
         type: choice
         options:
-          - 'fox_tornado-eng'
-          - 'orangefox_tornado-eng'
-          - 'omni_tornado-eng'
-          - 'twrp_tornado-eng'
+          - 'fox_storm-eng'
+          - 'orangefox_storm-eng'
+          - 'omni_storm-eng'
+          - 'twrp_storm-eng'
 
 jobs:
   build:
@@ -72,11 +72,11 @@ jobs:
 
       - name: Copy Device Tree
         run: |
-          mkdir -p /tmp/fox/device/xiaomi/tornado
+          mkdir -p /tmp/fox/device/xiaomi/storm
           rsync -a \
             --exclude=.git \
             --exclude=.github \
-            ./ /tmp/fox/device/xiaomi/tornado/
+            ./ /tmp/fox/device/xiaomi/storm/
 
       - name: Build OrangeFox Recovery
         run: |
@@ -84,15 +84,15 @@ jobs:
           set +e
           source build/envsetup.sh
           set -e
-          echo "=== Lunching target: ${{ github.event.inputs.BUILD_TARGET || 'fox_tornado-eng' }} ==="
-          lunch ${{ github.event.inputs.BUILD_TARGET || 'fox_tornado-eng' }}
+          echo "=== Lunching target: ${{ github.event.inputs.BUILD_TARGET || 'fox_storm-eng' }} ==="
+          lunch ${{ github.event.inputs.BUILD_TARGET || 'fox_storm-eng' }}
           echo "=== Building vendorbootimage ==="
           mka vendorbootimage
 
       - name: Show Build Output
         if: always()
         run: |
-          find /tmp/fox/out/target/product/tornado -maxdepth 2 -type f || true
+          find /tmp/fox/out/target/product/storm -maxdepth 2 -type f || true
 
       - name: Fix Permissions
         if: always()
@@ -104,13 +104,13 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: OrangeFox-tornado
+          name: OrangeFox-storm
           if-no-files-found: warn
           path: |
-            /tmp/fox/out/target/product/tornado/OrangeFox*.zip
-            /tmp/fox/out/target/product/tornado/OrangeFox*.img
-            /tmp/fox/out/target/product/tornado/vendor_boot.img
-            /tmp/fox/out/target/product/tornado/vendorboot.img
-            /tmp/fox/out/target/product/tornado/vendor_ramdisk_recovery.cpio
-            /tmp/fox/out/target/product/tornado/recovery.img
-            /tmp/fox/out/target/product/tornado/boot.img
+            /tmp/fox/out/target/product/storm/OrangeFox*.zip
+            /tmp/fox/out/target/product/storm/OrangeFox*.img
+            /tmp/fox/out/target/product/storm/vendor_boot.img
+            /tmp/fox/out/target/product/storm/vendorboot.img
+            /tmp/fox/out/target/product/storm/vendor_ramdisk_recovery.cpio
+            /tmp/fox/out/target/product/storm/recovery.img
+            /tmp/fox/out/target/product/storm/boot.img

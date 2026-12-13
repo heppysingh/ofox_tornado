@@ -5,9 +5,9 @@
 #
 
 # Device Info
-export TARGET_DEVICE="tornado"
-export FOX_TARGET_DEVICES="tornado"
-export TARGET_DEVICE_ALT="tornado"
+export TARGET_DEVICE="storm"
+export FOX_TARGET_DEVICES="storm"
+export TARGET_DEVICE_ALT="storm"
 export OF_MAINTAINER="heppysingh"
 
 # Target Architecture
@@ -54,5 +54,5 @@ export OF_FBE_METADATA_MOUNT_IGNORE=1
 export OF_ENABLE_LPTOOLS=1
 export OF_ENABLE_ALL_PARTITION_TOOLS=1
 export OF_QUICK_BACKUP_LIST="/boot;/data;/super;"
-export OF_MAINTAINER_AVATAR="$(gettop)/device/xiaomi/tornado/maintainer_avatar.png"
+export OF_MAINTAINER_AVATAR="$(gettop)/device/xiaomi/storm/maintainer_avatar.png"
 cp "${OF_MAINTAINER_AVATAR}" "$(gettop)/bootable/recovery/gui/theme/portrait_hdpi/images/Default/About/maintainer.png"

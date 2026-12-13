@@ -1,4 +1,4 @@
-# OrangeFox Recovery Project for Redmi 15C 5G (tornado)
+# OrangeFox Recovery Project for Redmi 15C 5G (storm)
 
 Device tree for building OrangeFox Recovery for **Redmi 15C 5G** (and variants).
 
@@ -15,7 +15,7 @@ Device tree for building OrangeFox Recovery for **Redmi 15C 5G** (and variants).
 | Feature | Specification |
 | :--- | :--- |
 | **Device** | Redmi 15C 5G / Redmi 15R 5G / Poco C85 5G |
-| **Codename** | `tornado` |
+| **Codename** | `storm` |
 | **SoC** | MediaTek MT6835 (Dimensity 6300) |
 | **Architecture** | ARM64 (64-bit) |
 | **Display** | 720 x 1640 (20.5:9), 90Hz/120Hz IPS LCD |

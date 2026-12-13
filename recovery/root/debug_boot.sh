@@ -61,9 +61,9 @@ else
 fi
 
 # Ensure device identity properties match tornado
-resetprop ro.product.name "tornado"
-resetprop ro.product.device "tornado"
-resetprop ro.product.board "tornado"
+resetprop ro.product.name "storm"
+resetprop ro.product.device "storm"
+resetprop ro.product.board "storm"
 resetprop ro.product.model "REDMI 15C 5G"
 resetprop ro.product.brand "Redmi"
 resetprop ro.product.manufacturer "Xiaomi"
