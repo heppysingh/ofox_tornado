@@ -20,7 +20,6 @@ pinctrl-mt6835.ko
 pinctrl-mtk-common-v2_debug.ko
 device-apc-common.ko
 device-apc-mt6835.ko
-dynamic_readahead.ko
 zsmalloc.ko
 zram.ko
 clk-common.ko
@@ -103,9 +102,6 @@ rpmb.ko
 rpmb-mtk.ko
 ufs-mediatek-mod.ko
 ufs-mediatek-dbg.ko
-miev.ko
-mi_rmap_efficiency.ko
-mi-memory.ko
 blocktag.ko
 pidmap.ko
 mtk-pmic-keys.ko
@@ -147,7 +143,6 @@ tcpc_upm7610.ko
 tcpc_rt1711h.ko
 mtk_chg_type_det.ko
 mtk_pd_adapter.ko
-perf_helper.ko
 mtk_pep50.ko
 mtk_pep40.ko
 mtk_pep45.ko
@@ -160,7 +155,6 @@ mt6377-battery.ko
 acl16_slg2.ko
 ds28e30.ko
 stick-a101.ko
-jakob_cw0830.ko
 pwm-mtk-disp.ko
 leds-mtk.ko
 leds-mtk-disp.ko
@@ -205,4 +199,3 @@ uload_ind.ko
 load_track.ko
 sec.ko
 perfhelper.ko
-kshrink_slabd.ko
